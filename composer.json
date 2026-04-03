@@ -18,7 +18,6 @@
     "christian-riesen/base32": "^1.6",
     "guzzlehttp/guzzle": "^7.0",
     "laravel/framework": "^8.33",
-    "paragonie/sodium_compat": "^1.16",
     "phpseclib/phpseclib": "^3.0",
     "symfony/filesystem": "^5.2"
   },
